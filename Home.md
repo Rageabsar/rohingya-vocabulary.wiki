@@ -1,116 +1,42 @@
-Welcome to the rohingya-vocabulary wiki!
-# Rohingya Language Project
+# Rohingya Vocabulary
 
-> A community-driven project for documenting, learning, preserving, and promoting the Rohingya language.
+This page is a collection of Rohingya words and expressions. The goal is to keep useful vocabulary in one place so it can be used for learning, documenting, and preserving the Rohingya language.
 
-## 📚 About Rohingya
+## Words
 
-Rohingya is a language spoken by Rohingya communities. This project aims to make useful Rohingya language resources easier to access digitally.
-
-## 🎯 Project Goals
-
-- Preserve Rohingya vocabulary and expressions
-- Document grammar and pronunciation
-- Create learning resources for beginners
-- Support digital use of Rohingya
-- Document Rohingya writing systems, including Hanifi Rohingya
-- Build tools that help people learn and use the language
-- Make resources accessible to future generations
-
-## 🗂️ Resources
-
-This wiki will contain resources about:
-
-- **Vocabulary**
-- **Grammar**
-- **Pronunciation**
-- **Common phrases**
-- **Hanifi Rohingya**
-- **Rohingyalish**
-- **Language-learning guides**
-- **Rohingya linguistic documentation**
-- **References and sources**
-
-## ✍️ Vocabulary
-
-Vocabulary entries should follow a consistent format:
-
-| Rohingya | Meaning | Part of speech | Example |
+| Rohingya | English | Part of Speech | Example |
 |---|---|---|---|
-| Add verified word | English meaning | Noun/Verb/etc. | Example sentence |
+| Add word here | Add meaning | Add type | Add example |
 
-Only add vocabulary that can be verified from reliable sources or native-speaker knowledge.
+## Categories
 
-## 🔤 Hanifi Rohingya
+Words can be added by topic, such as:
 
-This section documents the Hanifi Rohingya script, including:
+- Greetings
+- Family
+- Food
+- Animals
+- Numbers
+- Colors
+- Places
+- Daily life
+- Actions
+- Feelings
+- Common expressions
 
-- Letters
-- Writing conventions
-- Syllables
-- Example words
-- Example sentences
-- Pronunciation
-- Historical information
-- References
+## Adding a Word
 
-## 🤖 Technology
+When adding a word, try to include:
 
-The project may also document digital tools for Rohingya, including:
+- The Rohingya word
+- Its English meaning
+- Part of speech, if known
+- An example sentence
+- Pronunciation or audio, if available
+- Any useful notes about how the word is used
 
-- Rohingya vocabulary databases
-- Language-learning applications
-- Digital dictionaries
-- Speech and text-to-speech projects
-- Translation tools
-- AI and NLP resources
+If a word has different forms or pronunciations, they can be included as well.
 
-## 📱 Language Learning App
+## About This Collection
 
-A Rohingya language-learning application is being developed to make learning resources more accessible.
-
-Possible features include:
-
-- Vocabulary
-- Pronunciation
-- Writing practice
-- Quizzes
-- Games
-- Audio
-- Offline learning
-- Hanifi Rohingya learning materials
-
-## 🤝 Contributing
-
-People can contribute by:
-
-1. Adding verified vocabulary
-2. Providing native-speaker corrections
-3. Adding example sentences
-4. Providing pronunciation recordings
-5. Adding reliable references
-6. Reporting mistakes
-7. Helping improve digital Rohingya resources
-
-## 📖 Sources
-
-Linguistic information should be supported by reliable sources whenever possible.
-
-Sources may include:
-
-- Published linguistic research
-- Dictionaries
-- Historical documents
-- Native-speaker contributions
-- Academic publications
-- Reputable language resources
-
-## ⚠️ Accuracy
-
-Rohingya has variation in vocabulary, pronunciation, and usage between speakers and communities.
-
-Where variations exist, they should be documented rather than incorrectly presented as a single universal form.
-
-## 🌍 Vision
-
-The long-term goal is to build a useful digital knowledge base for the Rohingya language and help make Rohingya language resources available to learners, speakers, researchers, developers, and future generations.
+This is an ongoing collection, so it will grow over time. The aim is to keep the vocabulary useful, natural, and as accurate as possible while documenting the different ways Rohingya is spoken and written.
